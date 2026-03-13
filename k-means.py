@@ -11,7 +11,7 @@ punto = puntos()
 print(punto)
 
 def calcular_distacia(x1, x2, y1, y2 ):
-   distacia = math.sqrt(((x2 - x1) ** 2) + ((y2-y1)**2))
+   distacia = math.sqrt(((x2 - x1) ** 2) - ((y2-y1)**2))
 
    return distacia
 
